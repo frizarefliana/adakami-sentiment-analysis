@@ -1,0 +1,24 @@
+{
+    "model_version": "V1",
+    "pretrained_model": "indobenchmark/indobert-base-p1",
+    "lowercase": true,
+    "remove_url": true,
+    "remove_username": true,
+    "remove_emoji": true,
+    "remove_emoticon": true,
+    "remove_hashtag_symbol": true,
+    "remove_numbers": true,
+    "remove_punctuation": true,
+    "normalize_repeated_characters": true,
+    "normalize_whitespace": true,
+    "normalize_slang": true,
+    "remove_stopwords": false,
+    "stemming": false,
+    "extended_typo_correction": false,
+    "dictionary_size": 66,
+    "max_length": 128,
+    "id2label": {
+        "0": "negative",
+        "1": "positive"
+    }
+}

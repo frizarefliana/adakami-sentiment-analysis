@@ -1,0 +1,66 @@
+{
+    "selected_model_version": "V1",
+    "architecture": "IndoBERT Base P1",
+    "pretrained_model": "indobenchmark/indobert-base-p1",
+    "source_model_path": "/content/drive/MyDrive/Analisis_Sentimen_AdaKami/model_baseline_v1",
+    "best_epoch": 1,
+    "selection_criteria": "Highest Validation F1-Macro",
+    "selection_reason": "Model selected based on the highest F1-Macro on the equivalent validation dataset.",
+    "validation_comparison_size": 2990,
+    "validation_f1_macro_v1": 0.94849070959021,
+    "validation_f1_macro_v2": 0.9472468129311999,
+    "validation_metrics": {
+        "accuracy": 0.9511705685618729,
+        "precision": 0.9514368976945667,
+        "recall": 0.9511705685618729,
+        "f1": 0.9509505214908858,
+        "f1_macro": 0.94849070959021
+    },
+    "test_metrics": {
+        "accuracy": 0.9494007989347537,
+        "precision": 0.949361586126243,
+        "recall": 0.9494007989347537,
+        "f1": 0.9492948197130756,
+        "f1_macro": 0.9469632768361582
+    },
+    "test_summary": {
+        "total": 1502,
+        "correct": 1426,
+        "incorrect": 76
+    },
+    "confusion_matrix": {
+        "true_negative": 874,
+        "false_positive": 31,
+        "false_negative": 45,
+        "true_positive": 552
+    },
+    "preprocessing": {
+        "version": "V1",
+        "lowercase": true,
+        "remove_url": true,
+        "remove_username": true,
+        "remove_emoji": true,
+        "remove_emoticon": true,
+        "remove_hashtag_symbol": true,
+        "remove_numbers": true,
+        "remove_punctuation": true,
+        "normalize_repeated_characters": true,
+        "normalize_whitespace": true,
+        "normalize_slang": true,
+        "remove_stopwords": false,
+        "stemming": false,
+        "extended_typo_correction": false,
+        "max_length": 128
+    },
+    "id2label": {
+        "0": "negative",
+        "1": "positive"
+    },
+    "evaluation_notes": [
+        "Model selection uses equivalent validation data.",
+        "Final testing reuses the original test dataset.",
+        "Manual testing is exploratory.",
+        "Sentiment labels are derived from review ratings.",
+        "Confidence scores are not calibrated probabilities."
+    ]
+}

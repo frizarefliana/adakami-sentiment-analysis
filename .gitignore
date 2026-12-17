@@ -1,0 +1,53 @@
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Environment variables and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
+# IDE settings
+.vscode/
+.idea/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# Training checkpoints
+checkpoints/
+checkpoints_*/
+model_baseline_v1/
+penyempurnaan_v2/
+
+# Datasets and prediction results
+*.csv
+*.xlsx
+*.xls
+*.tsv
+live_demo/
+hasil_evaluasi/
+hasil_evaluasi_model_final/
+
+# Archive files
+*.zip
+*.rar
+*.7z
+
+# Temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
+
+# Development assistant configurations
+.agents/
+.claude/

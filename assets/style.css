@@ -1,0 +1,263 @@
+
+/* ==========================================
+   MAIN PAGE
+   ========================================== */
+
+.block-container {
+    max-width: 1400px;
+    padding-top: 2.5rem;
+    padding-bottom: 3rem;
+}
+
+h1 {
+    font-weight: 800 !important;
+    letter-spacing: -1px;
+}
+
+h2 {
+    font-weight: 700 !important;
+    letter-spacing: -0.5px;
+}
+
+h3 {
+    font-weight: 600 !important;
+}
+
+
+/* ==========================================
+   SIDEBAR
+   ========================================== */
+
+[data-testid="stSidebar"] {
+    border-right: 1px solid #30455B;
+}
+
+[data-testid="stSidebar"] h1 {
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] {
+    gap: 8px;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label {
+    padding: 10px 12px;
+    border-radius: 8px;
+    transition: background-color 0.2s ease;
+}
+
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {
+    background-color: #29465B;
+}
+
+
+/* ==========================================
+   METRIC CARDS
+   ========================================== */
+
+[data-testid="stMetric"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-top: 4px solid #0D9488;
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.05);
+}
+
+[data-testid="stMetricLabel"] {
+    color: #64748B;
+    font-weight: 600;
+}
+
+[data-testid="stMetricValue"] {
+    color: #0F172A;
+    font-weight: 750;
+}
+
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.stButton button,
+.stDownloadButton button {
+    border-radius: 10px;
+    min-height: 45px;
+    font-weight: 600;
+    transition: box-shadow 0.2s ease;
+}
+
+.stButton button:hover,
+.stDownloadButton button:hover {
+    box-shadow: 0 4px 12px rgba(13, 148, 136, 0.18);
+}
+
+
+/* ==========================================
+   INPUT COMPONENTS
+   ========================================== */
+
+[data-testid="stTextArea"] textarea {
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+
+[data-testid="stFileUploaderDropzone"] {
+    border: 2px dashed #94A3B8;
+    border-radius: 14px;
+    background-color: #FFFFFF;
+    padding: 18px;
+}
+
+
+/* ==========================================
+   CHARTS AND TABLES
+   ========================================== */
+
+[data-testid="stPlotlyChart"] {
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 14px;
+    padding: 10px;
+    box-shadow: 0 3px 10px rgba(15, 23, 42, 0.04);
+}
+
+[data-testid="stDataFrame"] {
+    border: 1px solid #E2E8F0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+
+/* ==========================================
+   EXPANDER AND ALERTS
+   ========================================== */
+
+[data-testid="stExpander"] {
+    border-radius: 10px;
+    background-color: #FFFFFF;
+}
+
+[data-testid="stAlert"] {
+    border-radius: 10px;
+}
+
+
+/* ==========================================
+   HERO HEADER
+   ========================================== */
+
+.hero-header {
+    background: linear-gradient(
+        120deg,
+        #10243A,
+        #134E4A,
+        #0D9488
+    );
+    padding: 32px;
+    border-radius: 16px;
+    margin-bottom: 24px;
+    color: #FFFFFF;
+}
+
+.hero-header h1 {
+    color: #FFFFFF !important;
+    font-size: 2.2rem;
+    margin: 8px 0;
+}
+
+.hero-header p {
+    color: #CCFBF1;
+    font-size: 1rem;
+    margin-bottom: 0;
+}
+
+.hero-eyebrow {
+    color: #99F6E4;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+
+/* ==========================================
+   SIDEBAR BRANDING
+   ========================================== */
+
+.sidebar-brand {
+    padding: 8px 4px 12px;
+}
+
+.brand-icon {
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.brand-name {
+    color: #FFFFFF;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: -0.8px;
+}
+
+.brand-description {
+    color: #CBD5E1;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.brand-tag {
+    display: inline-block;
+    background-color: rgba(45, 212, 191, 0.12);
+    color: #5EEAD4;
+    border: 1px solid rgba(45, 212, 191, 0.25);
+    border-radius: 6px;
+    padding: 5px 9px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+
+/* ==========================================
+   SIDEBAR MODEL INFORMATION
+   ========================================== */
+
+.sidebar-model {
+    background-color: #1E354C;
+    border: 1px solid #30455B;
+    border-radius: 12px;
+    padding: 18px;
+}
+
+.model-heading {
+    color: #94A3B8;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+}
+
+.model-accuracy {
+    color: #5EEAD4;
+    font-size: 34px;
+    font-weight: 800;
+    margin-top: 8px;
+}
+
+.model-caption {
+    color: #CBD5E1;
+    font-size: 12px;
+}
+
+.sidebar-model hr {
+    border: none;
+    border-top: 1px solid #40566D;
+    margin: 15px 0;
+}
+
+.model-detail {
+    color: #E2E8F0;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
