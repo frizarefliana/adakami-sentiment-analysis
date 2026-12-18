@@ -166,8 +166,13 @@ http://localhost:8501
 
 ## Public Deployment
 
-Aplikasi direncanakan untuk dipublikasikan melalui
-Streamlit Community Cloud.
+## Live Application
+
+The AdaKami Sentiment Analysis application is deployed
+on Streamlit Community Cloud and publicly accessible.
+
+- Live Website: [AdaKami Sentiment Analysis](https://adakami-sentiment-analysis.streamlit.app/)
+- Deployment Platform: Streamlit Community Cloud
 
 ## Limitations
 
